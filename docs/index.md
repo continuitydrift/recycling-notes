@@ -1,4 +1,3 @@
-
 ---
 date: 2026-07-08
 type: notes
@@ -9,6 +8,16 @@ tags: [recycling, mask]
 # Resource List
 
 [Here](recycling-guide.md) is an updated, hopefully accurate, list of nearby locations to recycle. Please send any additions or corrections to me or Cattail.
+
+## 11-30-2026
+
+I was surprised to find, in little drawers in the machine shed, the kind of wire connectors that I needed for the DC wiring I was doing in the Treehouse.
+
+I also grabbed a battery powered circular saw that was in the Freestore, to see if it works. 
+
+Part of why I took the job of recyclist was to have knowledge and access to reclaimable materials. My dream aesthetic is upcycled bricolage, the repurposing of what I can find, rather than finding exactly the right thing to buy. To be a scavenger of scrap, a jerry-rigger of junk.
+
+More, to facilitate the flow of tools, to be a market mover in a networked gift exchange. 
 
 ## Mask
 
